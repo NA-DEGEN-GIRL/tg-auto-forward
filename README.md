@@ -27,10 +27,10 @@ copy.env (예시)
 ```
 BOT_TOKEN= 여러분의_텔레그램_봇_토큰
 CHANNEL_ID= 모니터링_할_채널_ID
-TARGET_GROUP_ID= 포워드할_타깃_그룹_or_채팅룸_ID
+TARGET_GROUP_IDS= 포워드할_그룹_ID_1,포워드할_그룹_ID_2
 ```
 
-- `CHANNEL_ID`와 `TARGET_GROUP_ID`는 각각 정수형(Chat ID)이어야 하며, 마이너스(-)가 붙는 경우도 있습니다.
+- `CHANNEL_ID`와 `TARGET_GROUP_IDS`는 정수형(Chat ID)이어야 하며, 마이너스(-)가 붙는 경우도 있습니다. `TARGET_GROUP_IDS`는 쉼표로 여러 곳을 지정할 수 있고, 한 곳이 실패해도 나머지에는 계속 전달합니다.
 
 ### 3. 패키지 설치
 
@@ -82,10 +82,10 @@ copy.env (Example)
 ```
 BOT_TOKEN= your_bot_token
 CHANNEL_ID= channel_id_to_monitor
-TARGET_GROUP_ID= target_group_or_chat_id
+TARGET_GROUP_IDS= target_chat_id_1,target_chat_id_2
 ```
 
-- Both `CHANNEL_ID` and `TARGET_GROUP_ID` must be integer Chat IDs. They may start with a minus sign (-).
+- `CHANNEL_ID` and `TARGET_GROUP_IDS` must be integer Chat IDs. They may start with a minus sign (-). `TARGET_GROUP_IDS` accepts a comma-separated list; a failure for one target does not stop forwarding to the others.
 
 ### 3. Install Requirements
 

@@ -3,3 +3,4 @@
 .venv/
 .command
 **gpt**
+__pycache__/
